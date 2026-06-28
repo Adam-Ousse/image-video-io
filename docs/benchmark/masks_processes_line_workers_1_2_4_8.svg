@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#18212f">Mask process scaling</text>
+<text x="24" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">Throughput across worker counts. Higher lines are better.</text>
+<line x1="76" y1="448.0" x2="710" y2="448.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="452.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">0</text>
+<line x1="76" y1="354.0" x2="710" y2="354.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="358.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">31</text>
+<line x1="76" y1="260.0" x2="710" y2="260.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="264.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">63</text>
+<line x1="76" y1="166.0" x2="710" y2="166.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="170.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">94</text>
+<line x1="76" y1="72.0" x2="710" y2="72.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="76.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">126</text>
+<line x1="76" y1="448" x2="710" y2="448" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="76" y1="72" x2="76" y2="448" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="76.0" y1="448" x2="76.0" y2="454" stroke="#94a3b8" stroke-width="1"/>
+<text x="76.0" y="474" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">1 worker</text>
+<line x1="287.3" y1="448" x2="287.3" y2="454" stroke="#94a3b8" stroke-width="1"/>
+<text x="287.3" y="474" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">2 workers</text>
+<line x1="498.7" y1="448" x2="498.7" y2="454" stroke="#94a3b8" stroke-width="1"/>
+<text x="498.7" y="474" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">4 workers</text>
+<line x1="710.0" y1="448" x2="710.0" y2="454" stroke="#94a3b8" stroke-width="1"/>
+<text x="710.0" y="474" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">8 workers</text>
+<text x="393.0" y="500" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">workers</text>
+<text x="20" y="260.0" transform="rotate(-90 20 260.0)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">MP/s</text>
+<polyline points="76.0,264.7 287.3,171.5 498.7,90.5 710.0,123.4" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="76.0" cy="264.7" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="76.0" y="255.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">61</text>
+<circle cx="287.3" cy="171.5" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="287.3" y="162.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">92</text>
+<circle cx="498.7" cy="90.5" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="498.7" y="81.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">119</text>
+<circle cx="710.0" cy="123.4" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="710.0" y="114.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">108</text>
+<line x1="742" y1="68" x2="762" y2="68" stroke="#2563eb" stroke-width="3"/>
+<circle cx="752" cy="68" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="770" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">opencv</text>
+<polyline points="76.0,222.1 287.3,115.1 498.7,72.0 710.0,137.3" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="76.0" cy="222.1" r="4" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<text x="76.0" y="213.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">75</text>
+<circle cx="287.3" cy="115.1" r="4" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<text x="287.3" y="106.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">111</text>
+<circle cx="498.7" cy="72.0" r="4" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<text x="498.7" y="63.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">126</text>
+<circle cx="710.0" cy="137.3" r="4" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<text x="710.0" y="128.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">104</text>
+<line x1="742" y1="92" x2="762" y2="92" stroke="#059669" stroke-width="3"/>
+<circle cx="752" cy="92" r="4" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<text x="770" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">pil_numpy</text>
+<polyline points="76.0,438.3 287.3,431.3 498.7,414.8 710.0,391.8" fill="none" stroke="#d97706" stroke-width="3"/>
+<circle cx="76.0" cy="438.3" r="4" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text x="76.0" y="429.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">3</text>
+<circle cx="287.3" cy="431.3" r="4" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text x="287.3" y="422.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">6</text>
+<circle cx="498.7" cy="414.8" r="4" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text x="498.7" y="405.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">11</text>
+<circle cx="710.0" cy="391.8" r="4" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text x="710.0" y="382.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0f172a">19</text>
+<line x1="742" y1="116" x2="762" y2="116" stroke="#d97706" stroke-width="3"/>
+<circle cx="752" cy="116" r="4" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text x="770" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">pypng</text>
+</svg>

@@ -1,0 +1,52 @@
+[project]
+name = "image-video-io"
+version = "0.1.0"
+description = "Benchmarks for image mask and video IO loaders."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0.0",
+    "opencv-python>=4.10.0",
+    "pandas>=2.2.0",
+    "pillow>=11.0.0",
+    "rich>=13.9.0",
+    "torch>=2.9.0",
+    "torchvision>=0.24.0",
+    "typer>=0.16.0",
+]
+
+[project.optional-dependencies]
+backends = [
+    "av>=15.0.0",
+    "decord>=0.6.0",
+    "imageio>=2.37.0",
+    "imageio-ffmpeg>=0.6.0",
+    "pypng>=0.20220715.0",
+    "torchcodec>=0.8.0",
+]
+test = [
+    "pytest>=8.3.0",
+]
+all = [
+    "av>=15.0.0",
+    "decord>=0.6.0",
+    "imageio>=2.37.0",
+    "imageio-ffmpeg>=0.6.0",
+    "pypng>=0.20220715.0",
+    "pytest>=8.3.0",
+    "torchcodec>=0.8.0",
+]
+
+[project.scripts]
+image-video-io-bench = "image_video_io_bench.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/image_video_io_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
